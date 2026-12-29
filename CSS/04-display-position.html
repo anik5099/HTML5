@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Display and Position</title>
+    <style>
+        .inline-example span { display: inline; background: lightblue; }
+        .block-example span { display: block; background: lightgreen; margin: 5px 0; }
+        .container {
+            position: relative;
+            width: 320px;
+            height: 150px;
+            border: 2px solid black;
+            margin-top: 20px;
+        }
+        .badge {
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            background: gold;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Display and Position</h1>
+    <h2>Inline</h2>
+    <div class="inline-example"><span>One</span> <span>Two</span></div>
+    <h2>Block</h2>
+    <div class="block-example"><span>One</span><span>Two</span></div>
+    <h2>Relative Parent + Absolute Child</h2>
+    <div class="container">
+        Parent container
+        <span class="badge">Top-right</span>
+    </div>
+</body>
+</html>
