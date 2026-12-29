@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Events and Input</title>
+</head>
+<body>
+    <h1>Greeting Application</h1>
+    <label for="nameInput">Your name:</label>
+    <input type="text" id="nameInput" placeholder="Enter your name">
+    <button id="greetButton">Greet</button>
+    <p id="result"></p>
+
+    <script>
+        const input = document.getElementById("nameInput");
+        const result = document.getElementById("result");
+
+        document.getElementById("greetButton").addEventListener("click", function () {
+            const name = input.value.trim();
+            result.textContent = name === ""
+                ? "Please enter your name."
+                : "Welcome, " + name + "!";
+        });
+
+        input.addEventListener("input", function () {
+            console.log("Current input:", input.value);
+        });
+    </script>
+</body>
+</html>
