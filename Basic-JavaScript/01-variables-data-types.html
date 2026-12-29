@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Variables</title>
+</head>
+<body>
+    <h1>Variables and Data Types</h1>
+    <p>Open Developer Tools (F12), then the Console tab.</p>
+    <script>
+        let studentName = "Rahim";
+        let age = 20;
+        const university = "Southeast University";
+        let isEnrolled = true;
+        let subjects = ["HTML", "CSS", "JavaScript"];
+        let student = { name: studentName, age: age };
+
+        console.log(studentName, age, university);
+        console.log(typeof studentName); // string
+        console.log(typeof age);         // number
+        console.log(typeof isEnrolled);  // boolean
+        console.log(subjects[0]);
+        console.log(student.name);
+        age = 21; // let can be reassigned
+        console.log("Updated age:", age);
+    </script>
+</body>
+</html>
