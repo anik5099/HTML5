@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Operators and Input</title>
+</head>
+<body>
+    <h1>Operators and User Input</h1>
+    <p>Open the Console to see the results.</p>
+    <button onclick="calculate()">Enter Two Numbers</button>
+    <script>
+        function calculate() {
+            const first = prompt("Enter the first number:");
+            if (first === null) return;
+
+            const second = prompt("Enter the second number:");
+            if (second === null) return;
+
+            if (first.trim() === "" || second.trim() === "") {
+                alert("Both numbers are required.");
+                return;
+            }
+
+            const a = Number(first);
+            const b = Number(second);
+            if (!Number.isFinite(a) || !Number.isFinite(b)) {
+                alert("Please enter valid numbers.");
+                return;
+            }
+
+            console.log("Addition:", a + b);
+            console.log("Subtraction:", a - b);
+            console.log("Multiplication:", a * b);
+            console.log("Division:", b === 0 ? "Undefined" : a / b);
+            console.log("a > b:", a > b);
+            console.log("a === b:", a === b);
+            alert("Sum = " + (a + b) + ". See the Console for more.");
+        }
+    </script>
+</body>
+</html>
