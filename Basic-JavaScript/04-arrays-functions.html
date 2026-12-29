@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Arrays and Functions</title>
+</head>
+<body>
+    <h1>Arrays and Functions</h1>
+    <p>Open the Console to see the output.</p>
+    <script>
+        const marks = [80, 75, 90, 65, 85];
+
+        function total(numbers) {
+            let sum = 0;
+            for (let number of numbers) {
+                sum += number;
+            }
+            return sum;
+        }
+
+        function average(numbers) {
+            if (numbers.length === 0) return 0;
+            return total(numbers) / numbers.length;
+        }
+
+        console.log("Original marks:", marks);
+        console.log("Total:", total(marks));
+        console.log("Average:", average(marks));
+
+        marks.push(95);
+        console.log("After push:", marks);
+
+        const isPass = score => score >= 40;
+        console.log("65 is a passing mark:", isPass(65));
+    </script>
+</body>
+</html>
