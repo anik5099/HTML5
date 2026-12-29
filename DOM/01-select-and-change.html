@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Selection</title>
+</head>
+<body>
+    <h1 id="heading">Hello, Students!</h1>
+    <p class="message">This paragraph will change.</p>
+    <button id="changeButton">Change Content</button>
+    <button id="resetButton">Reset</button>
+
+    <script>
+        // Select elements from the DOM.
+        const heading = document.getElementById("heading");
+        const message = document.querySelector(".message");
+        const changeButton = document.getElementById("changeButton");
+
+        changeButton.addEventListener("click", function () {
+            heading.textContent = "Welcome to DOM!";
+            message.textContent = "JavaScript changed this paragraph.";
+            heading.style.color = "blue";
+        });
+
+        document.getElementById("resetButton").addEventListener("click", function () {
+            heading.textContent = "Hello, Students!";
+            message.textContent = "This paragraph will change.";
+            heading.style.color = "";
+        });
+    </script>
+</body>
+</html>
