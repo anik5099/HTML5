@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors</title>
+    <style>
+        /* Element selector */
+        h1 { color: darkblue; }
+
+        /* Class selector */
+        .highlight { background-color: lightyellow; }
+
+        /* ID selector */
+        #important { color: darkred; font-weight: bold; }
+
+        /* Descendant selector */
+        section p { font-style: italic; }
+
+        /* Hover pseudo-class */
+        button:hover { background-color: lightblue; }
+    </style>
+</head>
+<body>
+    <h1>CSS Selectors</h1>
+    <p>Normal paragraph.</p>
+    <p class="highlight">Paragraph using a class selector.</p>
+    <p id="important">Paragraph using an ID selector.</p>
+    <section><p>Paragraph inside a section.</p></section>
+    <button>Hover over me</button>
+</body>
+</html>
